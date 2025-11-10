@@ -1,0 +1,22 @@
+
+{
+  "name": "atu/php-app",
+  "description": "ATU PHP App (minimal MVC + internal task tracker, ready for Codespaces)",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.0"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  },
+  "scripts": {
+    "serve": "php -S 0.0.0.0:8000 -t public",
+    "test": "phpunit --configuration tests/phpunit.xml"
+  }
+}

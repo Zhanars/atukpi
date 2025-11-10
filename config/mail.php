@@ -1,0 +1,1 @@
+<?php return ['log'=>getenv('MAIL_LOG')?:__DIR__.'/../storage/logs/app.log'];

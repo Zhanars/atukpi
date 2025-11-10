@@ -1,0 +1,1 @@
+<?php declare(strict_types=1);\nnamespace App\\Models;\nfinal class Task { public string $id; public string $title; public string $description=''; public string $status='backlog'; public string $priority='normal'; public ?string $assignee=null; public ?string $dueDate=null; public string $createdAt; public string $updatedAt;}\n

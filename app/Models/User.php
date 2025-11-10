@@ -1,0 +1,1 @@
+<?php declare(strict_types=1);\nnamespace App\\Models;\nfinal class User { public string $id; public string $email; public string $password_hash; public string $role='user'; public bool $is_blocked=false;}\n

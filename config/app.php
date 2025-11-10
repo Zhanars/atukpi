@@ -1,0 +1,1 @@
+<?php return ['timezone'=>getenv('APP_TIMEZONE')?:'Asia/Almaty','locale'=>getenv('APP_LOCALE')?:'ru'];

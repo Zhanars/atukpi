@@ -1,0 +1,1 @@
+<?php declare(strict_types=1);\nnamespace App\\Controllers;\nuse App\\Core\\{Controller};\nfinal class AdminController extends Controller { public function index(): void { $this->res->view('admin/index', ['title'=>'Админ-панель']); }}\n

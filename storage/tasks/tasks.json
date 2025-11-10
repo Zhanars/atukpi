@@ -1,0 +1,6 @@
+
+[
+  {"id":"T-0001","title":"Настроить devcontainer","description":"","status":"review","priority":"high","assignee":null,"dueDate":"2025-11-20","createdAt":"2025-11-01T10:00:00+06:00","updatedAt":"2025-11-01T10:00:00+06:00"},
+  {"id":"T-0002","title":"Подготовить README","description":"","status":"done","priority":"normal","assignee":null,"dueDate":"2025-11-15","createdAt":"2025-11-01T11:00:00+06:00","updatedAt":"2025-11-01T11:00:00+06:00"},
+  {"id":"T-0003","title":"Скелет Kanban","description":"","status":"in_progress","priority":"normal","assignee":null,"dueDate":"2025-11-25","createdAt":"2025-11-02T09:00:00+06:00","updatedAt":"2025-11-02T09:00:00+06:00"}
+]
